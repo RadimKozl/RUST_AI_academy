@@ -1,0 +1,21 @@
+{
+  "server_name": "universal-sqlite-mcp-server",
+  "server_version": "0.1.0",
+  "bind_addr": "127.0.0.1:3006",
+  "db_path": ".\\source\\formula1_worl_championship.sqlite",
+  "allow_write": false,
+  "default_max_rows": 100,
+  "hard_max_rows": 1000,
+  "default_page_size": 25,
+  "max_page_size": 500,
+  "sample_rows_limit": 5,
+  "domain_instructions": "You are querying the Formula 1 World Championship SQLite database. Always inspect schema and foreign keys first, use explicit JOINs on *_id columns, and use paginated_query for large tables such as lap_times or results.",
+  "custom_prompts": [
+    {
+      "name": "f1_driver_standings",
+      "description": "Generate a SQL query to rank Formula 1 drivers by championship points or wins.",
+      "arguments": ["season_year"],
+      "template": "Write a read-only SQLite query against the F1 database to rank drivers by total points and race wins for season {{season_year}}. Join results, races, and drivers."
+    }
+  ]
+}
