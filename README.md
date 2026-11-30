@@ -40,6 +40,7 @@ The academy is structured progressively from data wrangling and classical ML to 
 ```text
 RUST_AI_academy/
 ├── README.md
+├── agents/                      # rig & graph-flow examples
 ├── base/                        # Base RUST examples
 ├── machine_learning/            # Linfa & SmartCore examples
 ├── mpc/                         # rmcp & tokio & axum examples
