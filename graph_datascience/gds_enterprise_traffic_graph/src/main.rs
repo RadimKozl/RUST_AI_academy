@@ -1,0 +1,70 @@
+use anyhow::{Context, Result};
+use gds_enterprise_traffic_graph::{
+    build_traffic_graph, extract_subgraph, load_traffic_rows, render_graph_summary,
+    write_attacks_by_dst_chart, write_dot_file, write_subgraph_svg, EdgeRankBy, SubgraphConfig,
+    SvgLayoutConfig,
+};
+
+fn main() -> Result<()> {
+    let csv_path = "data/enterprise_network_traffic_dirty_test.csv";
+    let rows = load_traffic_rows(csv_path)
+        .with_context(|| format!("failed to load dataset from '{csv_path}'"))?;
+
+    let (full_graph, stats) =
+        build_traffic_graph(&rows).context("failed to build full traffic graph")?;
+
+    println!(
+        "Full graph loaded: {} nodes, {} edges (from {} rows, {} attacks)\n",
+        full_graph.node_count(),
+        full_graph.edge_count(),
+        stats.total_rows,
+        stats.attack_rows
+    );
+
+    let layout_cfg = SvgLayoutConfig::default();
+
+    // 1. Bounded subgraph of the top traffic edges (max 10 nodes, max 12 edges)
+    let top_traffic_cfg = SubgraphConfig {
+        max_nodes: 10,
+        max_edges: 12,
+        only_attacks: false,
+        rank_by: EdgeRankBy::FlowCount,
+    };
+    let traffic_subgraph = extract_subgraph(&full_graph, top_traffic_cfg)
+        .context("failed to extract top-traffic subgraph")?;
+
+    println!(
+        "{}",
+        render_graph_summary("Top Traffic Subgraph", &traffic_subgraph, Some(&stats))
+    );
+    write_dot_file(&traffic_subgraph, "subgraph_top_traffic.dot")
+        .context("failed to write subgraph_top_traffic.dot")?;
+    write_subgraph_svg(&traffic_subgraph, layout_cfg, "subgraph_top_traffic.svg")
+        .context("failed to write subgraph_top_traffic.svg")?;
+
+    // 2. Bounded subgraph focused strictly on Attack edges (max 8 nodes, max 10 edges)
+    let attack_cfg = SubgraphConfig {
+        max_nodes: 8,
+        max_edges: 10,
+        only_attacks: true,
+        rank_by: EdgeRankBy::AttackCount,
+    };
+    let attack_subgraph = extract_subgraph(&full_graph, attack_cfg)
+        .context("failed to extract attack subgraph")?;
+
+    println!(
+        "{}",
+        render_graph_summary("Attack Subgraph", &attack_subgraph, None)
+    );
+    write_dot_file(&attack_subgraph, "subgraph_attacks.dot")
+        .context("failed to write subgraph_attacks.dot")?;
+    write_subgraph_svg(&attack_subgraph, layout_cfg, "subgraph_attacks.svg")
+        .context("failed to write subgraph_attacks.svg")?;
+
+    // 3. Bar chart of attacks per destination node via plotters
+    write_attacks_by_dst_chart(&rows, "attacks_by_dst.png")
+        .context("failed to write attacks_by_dst.png")?;
+
+    println!("Exported DOT, SVG, and PNG files.");
+    Ok(())
+}
