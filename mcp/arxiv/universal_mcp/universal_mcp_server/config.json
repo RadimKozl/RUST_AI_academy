@@ -1,0 +1,17 @@
+{
+  "server_name": "arxiv-mcp-server",
+  "server_version": "0.1.0",
+  "bind_addr": "127.0.0.1:3007",
+  "arxiv_api_base_url": "https://export.arxiv.org/api/query",
+  "user_agent": "rust-ai-academy-arxiv-mcp/0.1.0 (mailto:dev@example.org)",
+  "min_request_interval_ms": 3000,
+  "default_page_size": 10,
+  "max_page_size": 100,
+  "featured_categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CR",
+    "stat.ML"
+  ]
+}
