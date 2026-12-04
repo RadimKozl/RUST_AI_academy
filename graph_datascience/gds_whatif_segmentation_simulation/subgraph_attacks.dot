@@ -1,0 +1,17 @@
+digraph {
+    0 [ label="Ext_Attacker" shape="ellipse"]
+    1 [ label="SIEM_Log" shape="box"]
+    2 [ label="File_Server" shape="box"]
+    3 [ label="DB_Server" shape="box"]
+    4 [ label="AD_Server" shape="box"]
+    5 [ label="WAF" shape="box"]
+    6 [ label="VPN_ZTNA" shape="box"]
+    7 [ label="Public_Web_Server" shape="box"]
+    0 -> 1 [ label="flows=148 (atk=148)\n21351240 B" color="red" penwidth=2]
+    0 -> 2 [ label="flows=137 (atk=137)\n15099606 B" color="red" penwidth=2]
+    0 -> 3 [ label="flows=133 (atk=133)\n12773255 B" color="red" penwidth=2]
+    0 -> 4 [ label="flows=119 (atk=119)\n19366932 B" color="red" penwidth=2]
+    0 -> 5 [ label="flows=94 (atk=94)\n48028 B" color="red" penwidth=2]
+    0 -> 6 [ label="flows=85 (atk=85)\n37084 B" color="red" penwidth=2]
+    0 -> 7 [ label="flows=78 (atk=78)\n35191 B" color="red" penwidth=2]
+}

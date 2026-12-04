@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <rect x="24" y="20" width="1232" height="84" rx="10" fill="#0f172a"/>
+  <text x="44" y="54" font-family="sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Enterprise Network Traffic — Graph Data Science Report</text>
+  <text x="44" y="84" font-family="monospace" font-size="14" fill="#cbd5e1">Nodes: 510   |   Edges: 2219   |   Cyclic: false   |   WCC: 1   |   SCC: 510 (largest: 1)</text>
+  <rect x="24" y="124" width="600" height="300" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="154" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">1. Top Targets by Incoming Attacks</text>
+  <text x="44" y="194.0" font-family="sans-serif" font-size="13" fill="#1e293b">SIEM_Log</text>
+  <rect x="210" y="180.0" width="260.0" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="478.0" y="194.0" font-family="monospace" font-size="12" fill="#0f172a">148 atk (332.6 MB)</text>
+  <text x="44" y="226.0" font-family="sans-serif" font-size="13" fill="#1e293b">File_Server</text>
+  <rect x="210" y="212.0" width="240.7" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="458.7" y="226.0" font-family="monospace" font-size="12" fill="#0f172a">137 atk (328.5 MB)</text>
+  <text x="44" y="258.0" font-family="sans-serif" font-size="13" fill="#1e293b">DB_Server</text>
+  <rect x="210" y="244.0" width="233.6" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="451.6" y="258.0" font-family="monospace" font-size="12" fill="#0f172a">133 atk (319.6 MB)</text>
+  <text x="44" y="290.0" font-family="sans-serif" font-size="13" fill="#1e293b">AD_Server</text>
+  <rect x="210" y="276.0" width="209.1" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="427.1" y="290.0" font-family="monospace" font-size="12" fill="#0f172a">119 atk (340.5 MB)</text>
+  <text x="44" y="322.0" font-family="sans-serif" font-size="13" fill="#1e293b">WAF</text>
+  <rect x="210" y="308.0" width="165.1" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="383.1" y="322.0" font-family="monospace" font-size="12" fill="#0f172a">94 atk (0.0 MB)</text>
+  <text x="44" y="354.0" font-family="sans-serif" font-size="13" fill="#1e293b">VPN_ZTNA</text>
+  <rect x="210" y="340.0" width="149.3" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="367.3" y="354.0" font-family="monospace" font-size="12" fill="#0f172a">85 atk (0.0 MB)</text>
+  <text x="44" y="386.0" font-family="sans-serif" font-size="13" fill="#1e293b">Public_Web_Server</text>
+  <rect x="210" y="372.0" width="137.0" height="18" rx="3" fill="#dc2626" opacity="0.85"/>
+  <text x="355.0" y="386.0" font-family="monospace" font-size="12" fill="#0f172a">78 atk (0.0 MB)</text>
+  <rect x="644" y="124" width="612" height="300" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="664" y="154" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">2. Exact Bridge Nodes (Brandes BC, endpoints=false)</text>
+  <text x="664" y="195" font-family="sans-serif" font-size="13" fill="#64748b">No intermediate bridge nodes (all paths are 1-hop).</text>
+  <rect x="24" y="444" width="600" height="292" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="474" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">3. Top Hubs by Total Flow Volume</text>
+  <text x="44" y="512.0" font-family="sans-serif" font-size="13" fill="#1e293b">ISP_A</text>
+  <rect x="210" y="498.0" width="240.0" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="458.0" y="512.0" font-family="monospace" font-size="12" fill="#0f172a">35141 flows (in:35141/out:0)</text>
+  <text x="44" y="543.0" font-family="sans-serif" font-size="13" fill="#1e293b">ISP_B</text>
+  <rect x="210" y="529.0" width="236.3" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="454.3" y="543.0" font-family="monospace" font-size="12" fill="#0f172a">34600 flows (in:34600/out:0)</text>
+  <text x="44" y="574.0" font-family="sans-serif" font-size="13" fill="#1e293b">AD_Server</text>
+  <rect x="210" y="560.0" width="73.6" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="291.6" y="574.0" font-family="monospace" font-size="12" fill="#0f172a">10781 flows (in:10781/out:0)</text>
+  <text x="44" y="605.0" font-family="sans-serif" font-size="13" fill="#1e293b">SIEM_Log</text>
+  <rect x="210" y="591.0" width="73.1" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="291.1" y="605.0" font-family="monospace" font-size="12" fill="#0f172a">10701 flows (in:10701/out:0)</text>
+  <text x="44" y="636.0" font-family="sans-serif" font-size="13" fill="#1e293b">File_Server</text>
+  <rect x="210" y="622.0" width="73.0" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="291.0" y="636.0" font-family="monospace" font-size="12" fill="#0f172a">10688 flows (in:10688/out:0)</text>
+  <text x="44" y="667.0" font-family="sans-serif" font-size="13" fill="#1e293b">DB_Server</text>
+  <rect x="210" y="653.0" width="71.3" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="289.3" y="667.0" font-family="monospace" font-size="12" fill="#0f172a">10445 flows (in:10445/out:0)</text>
+  <text x="44" y="698.0" font-family="sans-serif" font-size="13" fill="#1e293b">VPN_ZTNA</text>
+  <rect x="210" y="684.0" width="43.8" height="18" rx="3" fill="#0d9488" opacity="0.85"/>
+  <text x="261.8" y="698.0" font-family="monospace" font-size="12" fill="#0f172a">6416 flows (in:85/out:6331)</text>
+  <rect x="644" y="444" width="612" height="292" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="664" y="474" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">4. Attacker Reachability &amp; Dijkstra Cost ('Ext_Attacker')</text>
+  <text x="664" y="504.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; SIEM_Log            | hops: 1 | cost: 0.006757</text>
+  <text x="664" y="535.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; File_Server         | hops: 1 | cost: 0.007299</text>
+  <text x="664" y="566.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; DB_Server           | hops: 1 | cost: 0.007519</text>
+  <text x="664" y="597.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; AD_Server           | hops: 1 | cost: 0.008403</text>
+  <text x="664" y="628.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; WAF                 | hops: 1 | cost: 0.010638</text>
+  <text x="664" y="659.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; VPN_ZTNA            | hops: 1 | cost: 0.011765</text>
+  <text x="664" y="690.0" font-family="monospace" font-size="13" fill="#1e293b">-&gt; Public_Web_Server   | hops: 1 | cost: 0.012821</text>
+</svg>
