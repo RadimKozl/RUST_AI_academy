@@ -1,0 +1,28 @@
+=== Global PageRank | weight: FlowCount ===
+Damping: 0.85 | Iterations: 123 | Converged: true | L1 delta: 8.86e-10
+Rank  Node                            Score    InFlows   OutFlows  InAttacks
+1     ISP_A                        0.172089      35141          0          0
+2     ISP_B                        0.169573      34600          0          0
+3     AD_Server                    0.030616      10781          0        119
+4     File_Server                  0.030383      10688          0        137
+5     SIEM_Log                     0.030337      10701          0        148
+6     DB_Server                    0.029759      10445          0        133
+7     WAF                          0.001173         94       6216         94
+8     VPN_ZTNA                     0.001162         85       6331         85
+9     Public_Web_Server            0.001154         78       6253         78
+10    Ext_Attacker                 0.001065          0        794          0
+11    Guest_Device_1               0.001065          0        199          0
+12    Guest_Device_10              0.001065          0        179          0
+13    Guest_Device_100             0.001065          0        187          0
+14    Guest_Device_11              0.001065          0        194          0
+15    Guest_Device_12              0.001065          0        191          0
+16    Guest_Device_13              0.001065          0        171          0
+17    Guest_Device_14              0.001065          0        184          0
+18    Guest_Device_15              0.001065          0        174          0
+19    Guest_Device_16              0.001065          0        162          0
+20    Guest_Device_17              0.001065          0        188          0
+21    Guest_Device_18              0.001065          0        219          0
+22    Guest_Device_19              0.001065          0        197          0
+23    Guest_Device_2               0.001065          0        165          0
+24    Guest_Device_20              0.001065          0        203          0
+25    Guest_Device_21              0.001065          0        177          0

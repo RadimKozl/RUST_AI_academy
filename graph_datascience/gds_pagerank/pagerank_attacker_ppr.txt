@@ -1,0 +1,28 @@
+=== Personalized PageRank (seeds: Ext_Attacker) | weight: AttackCount ===
+Damping: 0.85 | Iterations: 132 | Converged: true | L1 delta: 9.65e-10
+Rank  Node                            Score    InFlows   OutFlows  InAttacks
+1     Ext_Attacker                 0.540541          0        794          0
+2     SIEM_Log                     0.085642      10701          0        148
+3     File_Server                  0.079277      10688          0        137
+4     DB_Server                    0.076962      10445          0        133
+5     AD_Server                    0.068861      10781          0        119
+6     WAF                          0.054394         94       6216         94
+7     VPN_ZTNA                     0.049186         85       6331         85
+8     Public_Web_Server            0.045136         78       6253         78
+9     Guest_Device_1               0.000000          0        199          0
+10    Guest_Device_10              0.000000          0        179          0
+11    Guest_Device_100             0.000000          0        187          0
+12    Guest_Device_11              0.000000          0        194          0
+13    Guest_Device_12              0.000000          0        191          0
+14    Guest_Device_13              0.000000          0        171          0
+15    Guest_Device_14              0.000000          0        184          0
+16    Guest_Device_15              0.000000          0        174          0
+17    Guest_Device_16              0.000000          0        162          0
+18    Guest_Device_17              0.000000          0        188          0
+19    Guest_Device_18              0.000000          0        219          0
+20    Guest_Device_19              0.000000          0        197          0
+21    Guest_Device_2               0.000000          0        165          0
+22    Guest_Device_20              0.000000          0        203          0
+23    Guest_Device_21              0.000000          0        177          0
+24    Guest_Device_22              0.000000          0        205          0
+25    Guest_Device_23              0.000000          0        168          0
