@@ -1,0 +1,5 @@
+=== Community Detection (LPA) | weight: FlowCount ===
+Iterations: 5 | Converged: true | Modularity Q: 0.234945 | Communities: 1
+
+  [Community 0] size=510 | int_flows=112613 | cross_flows=0 | int_atk=794 | cross_atk=0
+    members: [AD_Server, DB_Server, Ext_Attacker, File_Server, Guest_Device_1, Guest_Device_10] ... (+504)

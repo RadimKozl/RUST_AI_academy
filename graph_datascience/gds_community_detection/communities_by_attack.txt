@@ -1,0 +1,62 @@
+=== Community Detection (LPA) | weight: AttackCount ===
+Iterations: 2 | Converged: true | Modularity Q: 0.000000 | Communities: 503
+
+  [Community 0] size=8 | int_flows=19594 | cross_flows=23278 | int_atk=794 | cross_atk=0
+    members: [AD_Server, DB_Server, Ext_Attacker, File_Server, Public_Web_Server, SIEM_Log] ... (+2)
+
+  [Community 1] size=1 | int_flows=0 | cross_flows=199 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_1]
+
+  [Community 2] size=1 | int_flows=0 | cross_flows=179 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_10]
+
+  [Community 3] size=1 | int_flows=0 | cross_flows=187 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_100]
+
+  [Community 4] size=1 | int_flows=0 | cross_flows=194 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_11]
+
+  [Community 5] size=1 | int_flows=0 | cross_flows=191 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_12]
+
+  [Community 6] size=1 | int_flows=0 | cross_flows=171 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_13]
+
+  [Community 7] size=1 | int_flows=0 | cross_flows=184 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_14]
+
+  [Community 8] size=1 | int_flows=0 | cross_flows=174 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_15]
+
+  [Community 9] size=1 | int_flows=0 | cross_flows=162 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_16]
+
+  [Community 10] size=1 | int_flows=0 | cross_flows=188 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_17]
+
+  [Community 11] size=1 | int_flows=0 | cross_flows=219 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_18]
+
+  [Community 12] size=1 | int_flows=0 | cross_flows=197 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_19]
+
+  [Community 13] size=1 | int_flows=0 | cross_flows=165 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_2]
+
+  [Community 14] size=1 | int_flows=0 | cross_flows=203 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_20]
+
+  [Community 15] size=1 | int_flows=0 | cross_flows=177 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_21]
+
+  [Community 16] size=1 | int_flows=0 | cross_flows=205 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_22]
+
+  [Community 17] size=1 | int_flows=0 | cross_flows=168 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_23]
+
+  [Community 18] size=1 | int_flows=0 | cross_flows=181 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_24]
+
+  [Community 19] size=1 | int_flows=0 | cross_flows=187 | int_atk=0 | cross_atk=0
+    members: [Guest_Device_25]
