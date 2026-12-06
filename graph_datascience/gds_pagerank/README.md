@@ -58,7 +58,7 @@ gds_pagerank/
 ### Prerequisites
 
 * Rust toolchain supporting `edition = "2024"` and `cargo`
-* Input CSV dataset located at `../gds_community_detection/data/enterprise_network_traffic_dirty_test.csv` (or update `csv_path` in `src/main.rs`)
+* Input CSV dataset located at `./data/enterprise_network_traffic_dirty_test.csv` (or update `csv_path` in `src/main.rs`)
 
 ### Run Tests
 

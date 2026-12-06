@@ -1,0 +1,28 @@
+=== Betweenness Centrality | weight: Uniform | undirected: true | norm: true ===
+Nodes: 510 | Top: 25
+Rank  Node                            Score     RawScore    InFlows   OutFlows
+1     ISP_A                        0.373010     48225.00      35141          0
+2     ISP_B                        0.373010     48225.00      34600          0
+3     AD_Server                    0.061705      7977.60      10781          0
+4     DB_Server                    0.061705      7977.60      10445          0
+5     File_Server                  0.061705      7977.60      10688          0
+6     SIEM_Log                     0.061705      7977.60      10701          0
+7     Staff_PC_1                   0.000042         5.41          0        196
+8     Staff_PC_10                  0.000042         5.41          0        198
+9     Staff_PC_100                 0.000042         5.41          0        174
+10    Staff_PC_101                 0.000042         5.41          0        189
+11    Staff_PC_102                 0.000042         5.41          0        211
+12    Staff_PC_103                 0.000042         5.41          0        168
+13    Staff_PC_104                 0.000042         5.41          0        175
+14    Staff_PC_105                 0.000042         5.41          0        189
+15    Staff_PC_106                 0.000042         5.41          0        184
+16    Staff_PC_107                 0.000042         5.41          0        185
+17    Staff_PC_108                 0.000042         5.41          0        194
+18    Staff_PC_109                 0.000042         5.41          0        176
+19    Staff_PC_11                  0.000042         5.41          0        186
+20    Staff_PC_110                 0.000042         5.41          0        208
+21    Staff_PC_111                 0.000042         5.41          0        183
+22    Staff_PC_112                 0.000042         5.41          0        184
+23    Staff_PC_113                 0.000042         5.41          0        226
+24    Staff_PC_114                 0.000042         5.41          0        175
+25    Staff_PC_115                 0.000042         5.41          0        176

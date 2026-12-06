@@ -5,7 +5,7 @@ use gds_pagerank::{
 };
 
 fn main() -> Result<()> {
-    let csv_path = "../gds_community_detection/data/enterprise_network_traffic_dirty_test.csv";
+    let csv_path = "./data/enterprise_network_traffic_dirty_test.csv";
     let rows = load_traffic_rows(csv_path)
         .with_context(|| format!("failed to load '{csv_path}'"))?;
     let graph = build_traffic_graph(&rows);

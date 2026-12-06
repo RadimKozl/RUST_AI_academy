@@ -1,0 +1,28 @@
+=== Betweenness Centrality | weight: AttackCount | undirected: false | norm: true ===
+Nodes: 510 | Top: 25
+Rank  Node                            Score     RawScore    InFlows   OutFlows
+1     AD_Server                    0.000000         0.00      10781          0
+2     DB_Server                    0.000000         0.00      10445          0
+3     Ext_Attacker                 0.000000         0.00          0        794
+4     File_Server                  0.000000         0.00      10688          0
+5     Guest_Device_1               0.000000         0.00          0        199
+6     Guest_Device_10              0.000000         0.00          0        179
+7     Guest_Device_100             0.000000         0.00          0        187
+8     Guest_Device_11              0.000000         0.00          0        194
+9     Guest_Device_12              0.000000         0.00          0        191
+10    Guest_Device_13              0.000000         0.00          0        171
+11    Guest_Device_14              0.000000         0.00          0        184
+12    Guest_Device_15              0.000000         0.00          0        174
+13    Guest_Device_16              0.000000         0.00          0        162
+14    Guest_Device_17              0.000000         0.00          0        188
+15    Guest_Device_18              0.000000         0.00          0        219
+16    Guest_Device_19              0.000000         0.00          0        197
+17    Guest_Device_2               0.000000         0.00          0        165
+18    Guest_Device_20              0.000000         0.00          0        203
+19    Guest_Device_21              0.000000         0.00          0        177
+20    Guest_Device_22              0.000000         0.00          0        205
+21    Guest_Device_23              0.000000         0.00          0        168
+22    Guest_Device_24              0.000000         0.00          0        181
+23    Guest_Device_25              0.000000         0.00          0        187
+24    Guest_Device_26              0.000000         0.00          0        186
+25    Guest_Device_27              0.000000         0.00          0        201
