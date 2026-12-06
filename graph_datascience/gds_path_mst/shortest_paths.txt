@@ -1,0 +1,8 @@
+=== Shortest Path | Ext_Attacker -> DB_Server | weight: FlowCount | undirected: true ===
+Status: REACHABLE | Hops: 1 | TotalCost: 0.007519
+  1. Ext_Attacker -> DB_Server  (cost=0.007519, flows=133, attacks=133)
+
+
+=== Shortest Path | Ext_Attacker -> DB_Server | weight: AttackCount | undirected: false ===
+Status: REACHABLE | Hops: 1 | TotalCost: 0.007519
+  1. Ext_Attacker -> DB_Server  (cost=0.007519, flows=133, attacks=133)

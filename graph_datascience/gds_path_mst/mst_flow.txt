@@ -1,0 +1,28 @@
+=== Minimum Spanning Tree (Kruskal) | weight: FlowCount ===
+MST Edges: 509 | Total Cost: 7.310681 | Showing Top: 25
+Rank  Node U                 Node V                         Cost    Flows  Attacks
+1     Public_Web_Server      SIEM_Log                   0.000616     1623        0
+2     WAF                    AD_Server                  0.000620     1613        0
+3     VPN_ZTNA               File_Server                0.000624     1603        0
+4     WAF                    File_Server                0.000626     1598        0
+5     VPN_ZTNA               SIEM_Log                   0.000636     1572        0
+6     VPN_ZTNA               DB_Server                  0.000641     1561        0
+7     Ext_Attacker           SIEM_Log                   0.006757      148      148
+8     IoT_Device_34          ISP_A                      0.008197      122        0
+9     Guest_Device_32        ISP_B                      0.008475      118        0
+10    IoT_Device_30          ISP_A                      0.008621      116        0
+11    Guest_Device_18        ISP_A                      0.008696      115        0
+12    IoT_Device_37          ISP_B                      0.008772      114        0
+13    IoT_Device_92          ISP_A                      0.008772      114        0
+14    Guest_Device_51        ISP_B                      0.008850      113        0
+15    Guest_Device_62        ISP_A                      0.008850      113        0
+16    IoT_Device_23          ISP_B                      0.009009      111        0
+17    IoT_Device_45          ISP_A                      0.009009      111        0
+18    IoT_Device_23          ISP_A                      0.009091      110        0
+19    IoT_Device_28          ISP_A                      0.009091      110        0
+20    Guest_Device_14        ISP_B                      0.009174      109        0
+21    Guest_Device_4         ISP_A                      0.009174      109        0
+22    Guest_Device_80        ISP_B                      0.009174      109        0
+23    Guest_Device_96        ISP_A                      0.009174      109        0
+24    IoT_Device_69          ISP_A                      0.009174      109        0
+25    IoT_Device_80          ISP_B                      0.009174      109        0
