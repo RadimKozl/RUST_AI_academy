@@ -1,0 +1,28 @@
+=== Scc Components ===
+Nodes: 510 | Components: 510 | Largest: 1 | Singletons: 510 | Cyclic: 0
+Rank  CompID       Size   IntFlows     IntAtk Cycle    Sample Members                      
+1     0               1          0          0 no       AD_Server                           
+2     1               1          0          0 no       DB_Server                           
+3     2               1          0          0 no       Ext_Attacker                        
+4     3               1          0          0 no       File_Server                         
+5     4               1          0          0 no       Guest_Device_1                      
+6     5               1          0          0 no       Guest_Device_10                     
+7     6               1          0          0 no       Guest_Device_100                    
+8     7               1          0          0 no       Guest_Device_11                     
+9     8               1          0          0 no       Guest_Device_12                     
+10    9               1          0          0 no       Guest_Device_13                     
+11    10              1          0          0 no       Guest_Device_14                     
+12    11              1          0          0 no       Guest_Device_15                     
+13    12              1          0          0 no       Guest_Device_16                     
+14    13              1          0          0 no       Guest_Device_17                     
+15    14              1          0          0 no       Guest_Device_18                     
+16    15              1          0          0 no       Guest_Device_19                     
+17    16              1          0          0 no       Guest_Device_2                      
+18    17              1          0          0 no       Guest_Device_20                     
+19    18              1          0          0 no       Guest_Device_21                     
+20    19              1          0          0 no       Guest_Device_22                     
+21    20              1          0          0 no       Guest_Device_23                     
+22    21              1          0          0 no       Guest_Device_24                     
+23    22              1          0          0 no       Guest_Device_25                     
+24    23              1          0          0 no       Guest_Device_26                     
+25    24              1          0          0 no       Guest_Device_27                     

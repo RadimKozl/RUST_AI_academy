@@ -1,0 +1,4 @@
+=== Wcc Components ===
+Nodes: 510 | Components: 1 | Largest: 510 | Singletons: 0 | Cyclic: 1
+Rank  CompID       Size   IntFlows     IntAtk Cycle    Sample Members                      
+1     0             510     112613        794 yes      AD_Server, DB_Server, Ext_Attacker, File_Server, Guest_Device_1
