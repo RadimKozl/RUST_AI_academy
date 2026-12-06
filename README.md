@@ -43,7 +43,7 @@ RUST_AI_academy/
 ├── agents/                      # rig & graph-flow examples
 ├── base/                        # Base RUST examples
 ├── machine_learning/            # Linfa & SmartCore examples
-├── mpc/                         # rmcp & tokio & axum examples
+├── mcp/                         # rmcp & tokio & axum examples
 ├── ndarray/                     # ndarray examples
 ├── notebooks/                   # using rust by notebooks
 └── polars/                      # polars
