@@ -1,0 +1,5 @@
+=== Louvain Communities | weight: FlowCount | gamma: 1.00 | levels: 3 | Q: 0.246420 ===
+Nodes: 510 | Communities: 2 | Showing Top: 2
+Rank  CommID       Size    IntWeight   AtkFlows   TotFlows  Sample Members                      
+1     0             349      53904.0          0      53904  Guest_Device_1, Guest_Device_10, Guest_Device_100, Guest_Device_11, Guest_Device_12
+2     1             161      32237.0        794      32237  AD_Server, DB_Server, Ext_Attacker, File_Server, Public_Web_Server

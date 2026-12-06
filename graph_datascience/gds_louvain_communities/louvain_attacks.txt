@@ -1,0 +1,28 @@
+=== Louvain Communities | weight: AttackCount | gamma: 1.00 | levels: 2 | Q: 0.000000 ===
+Nodes: 510 | Communities: 503 | Showing Top: 25
+Rank  CommID       Size    IntWeight   AtkFlows   TotFlows  Sample Members                      
+1     0               8        794.0        794      19594  AD_Server, DB_Server, Ext_Attacker, File_Server, Public_Web_Server
+2     1               1          0.0          0          0  Guest_Device_1                      
+3     2               1          0.0          0          0  Guest_Device_10                     
+4     3               1          0.0          0          0  Guest_Device_100                    
+5     4               1          0.0          0          0  Guest_Device_11                     
+6     5               1          0.0          0          0  Guest_Device_12                     
+7     6               1          0.0          0          0  Guest_Device_13                     
+8     7               1          0.0          0          0  Guest_Device_14                     
+9     8               1          0.0          0          0  Guest_Device_15                     
+10    9               1          0.0          0          0  Guest_Device_16                     
+11    10              1          0.0          0          0  Guest_Device_17                     
+12    11              1          0.0          0          0  Guest_Device_18                     
+13    12              1          0.0          0          0  Guest_Device_19                     
+14    13              1          0.0          0          0  Guest_Device_2                      
+15    14              1          0.0          0          0  Guest_Device_20                     
+16    15              1          0.0          0          0  Guest_Device_21                     
+17    16              1          0.0          0          0  Guest_Device_22                     
+18    17              1          0.0          0          0  Guest_Device_23                     
+19    18              1          0.0          0          0  Guest_Device_24                     
+20    19              1          0.0          0          0  Guest_Device_25                     
+21    20              1          0.0          0          0  Guest_Device_26                     
+22    21              1          0.0          0          0  Guest_Device_27                     
+23    22              1          0.0          0          0  Guest_Device_28                     
+24    23              1          0.0          0          0  Guest_Device_29                     
+25    24              1          0.0          0          0  Guest_Device_3                      
