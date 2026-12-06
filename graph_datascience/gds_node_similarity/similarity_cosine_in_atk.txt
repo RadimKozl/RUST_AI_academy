@@ -1,0 +1,23 @@
+=== Node Similarity | metric: Cosine | dir: Incoming | weight: AttackCount ===
+MinSim: 0.500 | PairsEvaluated: 129795 | ReturnedPairs: 20
+Rank  Node A                 Node B                        Sim   Shared Detail                  
+1     AD_Server              DB_Server                1.000000        1 ||a||=119.0,||b||=133.0 
+2     AD_Server              File_Server              1.000000        1 ||a||=119.0,||b||=137.0 
+3     AD_Server              Public_Web_Server        1.000000        1 ||a||=119.0,||b||=78.0  
+4     AD_Server              SIEM_Log                 1.000000        1 ||a||=119.0,||b||=148.0 
+5     AD_Server              VPN_ZTNA                 1.000000        1 ||a||=119.0,||b||=85.0  
+6     AD_Server              WAF                      1.000000        1 ||a||=119.0,||b||=94.0  
+7     DB_Server              File_Server              1.000000        1 ||a||=133.0,||b||=137.0 
+8     DB_Server              Public_Web_Server        1.000000        1 ||a||=133.0,||b||=78.0  
+9     DB_Server              SIEM_Log                 1.000000        1 ||a||=133.0,||b||=148.0 
+10    DB_Server              VPN_ZTNA                 1.000000        1 ||a||=133.0,||b||=85.0  
+11    DB_Server              WAF                      1.000000        1 ||a||=133.0,||b||=94.0  
+12    File_Server            Public_Web_Server        1.000000        1 ||a||=137.0,||b||=78.0  
+13    File_Server            SIEM_Log                 1.000000        1 ||a||=137.0,||b||=148.0 
+14    File_Server            VPN_ZTNA                 1.000000        1 ||a||=137.0,||b||=85.0  
+15    File_Server            WAF                      1.000000        1 ||a||=137.0,||b||=94.0  
+16    Public_Web_Server      SIEM_Log                 1.000000        1 ||a||=78.0,||b||=148.0  
+17    Public_Web_Server      VPN_ZTNA                 1.000000        1 ||a||=78.0,||b||=85.0   
+18    Public_Web_Server      WAF                      1.000000        1 ||a||=78.0,||b||=94.0   
+19    SIEM_Log               VPN_ZTNA                 1.000000        1 ||a||=148.0,||b||=85.0  
+20    SIEM_Log               WAF                      1.000000        1 ||a||=148.0,||b||=94.0  
