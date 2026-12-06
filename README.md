@@ -30,7 +30,7 @@ The academy is structured progressively from data wrangling and classical ML to 
 | **Classical ML** | Regression, classification, clustering, and evaluation | `linfa`, `smartcore`, feature pipelines, `Result`-based error handling |
 | **Deep Learning** | Neural networks, autodiff, training loops, and GPU/WGPU backends | `burn`, tensor shapes, custom layers, model serialization |
 | **LLM & Agents** | Embeddings, RAG pipelines, tool calling, and structured outputs | `rig`, `graph-flow` |
-| **MPC-servers** | Create mcp servers for AI agents | |
+| **MCP-servers** | Create mcp servers for AI agents | |
 | **Inference & Serving** | Low-latency model serving, microservices, and Python interop | `tokio`, `axum`, `pyo3` |
 
 ---
