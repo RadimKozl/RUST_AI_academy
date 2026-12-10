@@ -1,0 +1,28 @@
+=== Triangle Counting & Clustering | weight: AttackCount | min_weight: 1.0 ===
+Nodes: 510 | Total Triangles: 0 | Avg Local CC: 0.000000 | Global Transitivity: 0.000000
+Rank  Node                          Triangles   Degree   Possible      LocalCC
+1     AD_Server                             0        1          0     0.000000
+2     DB_Server                             0        1          0     0.000000
+3     Ext_Attacker                          0        7         21     0.000000
+4     File_Server                           0        1          0     0.000000
+5     Guest_Device_1                        0        0          0     0.000000
+6     Guest_Device_10                       0        0          0     0.000000
+7     Guest_Device_100                      0        0          0     0.000000
+8     Guest_Device_11                       0        0          0     0.000000
+9     Guest_Device_12                       0        0          0     0.000000
+10    Guest_Device_13                       0        0          0     0.000000
+11    Guest_Device_14                       0        0          0     0.000000
+12    Guest_Device_15                       0        0          0     0.000000
+13    Guest_Device_16                       0        0          0     0.000000
+14    Guest_Device_17                       0        0          0     0.000000
+15    Guest_Device_18                       0        0          0     0.000000
+16    Guest_Device_19                       0        0          0     0.000000
+17    Guest_Device_2                        0        0          0     0.000000
+18    Guest_Device_20                       0        0          0     0.000000
+19    Guest_Device_21                       0        0          0     0.000000
+20    Guest_Device_22                       0        0          0     0.000000
+21    Guest_Device_23                       0        0          0     0.000000
+22    Guest_Device_24                       0        0          0     0.000000
+23    Guest_Device_25                       0        0          0     0.000000
+24    Guest_Device_26                       0        0          0     0.000000
+25    Guest_Device_27                       0        0          0     0.000000
