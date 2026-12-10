@@ -57,7 +57,7 @@ cargo test
 cargo run
 ```
 
-By default, `src/main.rs` loads `../gds_community_detection/data/enterprise_network_traffic_dirty_test.csv` and writes:
+By default, `src/main.rs` loads `./data/enterprise_network_traffic_dirty_test.csv` and writes:
 * `triangles_topological.txt` and `triangles_topological_top10.png`
 * `triangles_attacks.txt` and `triangles_attacks_top10.png`
 
