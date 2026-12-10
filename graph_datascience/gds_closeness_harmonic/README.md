@@ -56,7 +56,7 @@ cargo test
 cargo run
 ```
 
-By default, `src/main.rs` reads `../gds_community_detection/data/enterprise_network_traffic_dirty_test.csv` and writes:
+By default, `src/main.rs` reads `./data/enterprise_network_traffic_dirty_test.csv` and writes:
 - `proximity_uniform.txt` and `proximity_uniform_top10.png`
 - `proximity_flows.txt` and `proximity_flows_top10.png`
 
@@ -69,7 +69,7 @@ use gds_closeness_harmonic::{
 };
 
 fn run_proximity() -> anyhow::Result<()> {
-    let rows = load_traffic_rows("../gds_community_detection/data/enterprise_network_traffic_dirty_test.csv")?;
+    let rows = load_traffic_rows("./data/enterprise_network_traffic_dirty_test.csv")?;
     let graph = build_traffic_graph(&rows);
 
     let report = compute_closeness_harmonic(
