@@ -1,0 +1,36 @@
+=== K-Core Decomposition | weight: Topological | min_weight: 1.0 ===
+Nodes: 510 | Max Coreness: 6 | Innermost Core Size: 306
+
+--- Core Levels (Descending k) ---
+k         Nodes  Sample Members                          
+6           306  AD_Server, DB_Server, File_Server, ISP_A, ISP_B
+5             4  Ext_Attacker, Public_Web_Server, VPN_ZTNA, WAF
+2           200  Guest_Device_1, Guest_Device_10, Guest_Device_100, Guest_Device_11, Guest_Device_12
+
+--- Top 25 Nodes by Coreness ---
+Rank  Node                           Coreness  Neighbors
+1     ISP_A                                 6        500
+2     ISP_B                                 6        500
+3     AD_Server                             6        304
+4     DB_Server                             6        304
+5     File_Server                           6        304
+6     SIEM_Log                              6        304
+7     Staff_PC_1                            6          6
+8     Staff_PC_10                           6          6
+9     Staff_PC_100                          6          6
+10    Staff_PC_101                          6          6
+11    Staff_PC_102                          6          6
+12    Staff_PC_103                          6          6
+13    Staff_PC_104                          6          6
+14    Staff_PC_105                          6          6
+15    Staff_PC_106                          6          6
+16    Staff_PC_107                          6          6
+17    Staff_PC_108                          6          6
+18    Staff_PC_109                          6          6
+19    Staff_PC_11                           6          6
+20    Staff_PC_110                          6          6
+21    Staff_PC_111                          6          6
+22    Staff_PC_112                          6          6
+23    Staff_PC_113                          6          6
+24    Staff_PC_114                          6          6
+25    Staff_PC_115                          6          6

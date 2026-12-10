@@ -1,0 +1,35 @@
+=== K-Core Decomposition | weight: FlowCount | min_weight: 200.0 ===
+Nodes: 510 | Max Coreness: 3 | Innermost Core Size: 7
+
+--- Core Levels (Descending k) ---
+k         Nodes  Sample Members                          
+3             7  AD_Server, DB_Server, File_Server, Public_Web_Server, SIEM_Log
+0           503  Ext_Attacker, Guest_Device_1, Guest_Device_10, Guest_Device_100, Guest_Device_11
+
+--- Top 25 Nodes by Coreness ---
+Rank  Node                           Coreness  Neighbors
+1     Public_Web_Server                     3          4
+2     VPN_ZTNA                              3          4
+3     WAF                                   3          4
+4     AD_Server                             3          3
+5     DB_Server                             3          3
+6     File_Server                           3          3
+7     SIEM_Log                              3          3
+8     Ext_Attacker                          0          0
+9     Guest_Device_1                        0          0
+10    Guest_Device_10                       0          0
+11    Guest_Device_100                      0          0
+12    Guest_Device_11                       0          0
+13    Guest_Device_12                       0          0
+14    Guest_Device_13                       0          0
+15    Guest_Device_14                       0          0
+16    Guest_Device_15                       0          0
+17    Guest_Device_16                       0          0
+18    Guest_Device_17                       0          0
+19    Guest_Device_18                       0          0
+20    Guest_Device_19                       0          0
+21    Guest_Device_2                        0          0
+22    Guest_Device_20                       0          0
+23    Guest_Device_21                       0          0
+24    Guest_Device_22                       0          0
+25    Guest_Device_23                       0          0
