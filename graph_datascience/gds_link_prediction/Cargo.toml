@@ -3,7 +3,7 @@ name = "gds_link_prediction"
 version = "0.1.0"
 edition = "2024"
 authors = ["Radim Közl"]
-description = "Create Community detection (GDS)"
+description = "Random walk and link prediction (Common Neighbors, Adamic-Adar) for network traffic graphs (GDS)"
 
 [lib]
 name = "gds_link_prediction"

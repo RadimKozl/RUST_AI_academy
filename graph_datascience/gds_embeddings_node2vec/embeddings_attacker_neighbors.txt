@@ -1,0 +1,30 @@
+=== Node2Vec Embeddings | query: Ext_Attacker | dim: 24 | p: 1.00, q: 0.50 ===
+Nodes: 510 | Walks/Node: 25 | WalkLen: 8
+
+--- Most Similar Nodes to 'Ext_Attacker' (Cosine Similarity) ---
+Rank  Candidate                         CosineSim
+1     Public_Web_Server                  0.768835
+2     WAF                                0.764398
+3     Staff_PC_276                       0.605089
+4     Staff_PC_78                        0.591934
+5     VPN_ZTNA                           0.569943
+6     Guest_Device_80                    0.566673
+7     Staff_PC_192                       0.546000
+8     Staff_PC_4                         0.540396
+9     IoT_Device_69                      0.536321
+10    Staff_PC_206                       0.532828
+11    Staff_PC_278                       0.532579
+12    Staff_PC_97                        0.526847
+13    Guest_Device_62                    0.523280
+14    Staff_PC_260                       0.471713
+15    Staff_PC_63                        0.465549
+16    Staff_PC_32                        0.460985
+17    Staff_PC_143                       0.452460
+18    IoT_Device_86                      0.450923
+19    Guest_Device_97                    0.449908
+20    Staff_PC_157                       0.437308
+21    Staff_PC_229                       0.416518
+22    Staff_PC_270                       0.416188
+23    Staff_PC_256                       0.416071
+24    Staff_PC_54                        0.415388
+25    Staff_PC_234                       0.412847
