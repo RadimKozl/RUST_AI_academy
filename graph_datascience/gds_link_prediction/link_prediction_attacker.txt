@@ -1,0 +1,58 @@
+=== Link Prediction & Random Walk | source: Ext_Attacker | walks: 1000 | steps: 4 ===
+Unconnected Candidates: 502 | Showing Top: 25
+
+--- Ranked by Adamic-Adar / Common Neighbors ---
+Rank  Target                         CN   AdamicAdar      RW_Prob
+1     Staff_PC_125                    4     0.699664     0.003250
+2     Staff_PC_51                     4     0.699664     0.002750
+3     Staff_PC_277                    4     0.699664     0.002500
+4     Staff_PC_53                     4     0.699664     0.002500
+5     Staff_PC_56                     4     0.699664     0.002500
+6     Staff_PC_6                      4     0.699664     0.002500
+7     Staff_PC_156                    4     0.699664     0.002250
+8     Staff_PC_171                    4     0.699664     0.002250
+9     Staff_PC_19                     4     0.699664     0.002250
+10    Staff_PC_192                    4     0.699664     0.002250
+11    Staff_PC_214                    4     0.699664     0.002250
+12    Staff_PC_240                    4     0.699664     0.002250
+13    Staff_PC_32                     4     0.699664     0.002250
+14    Staff_PC_35                     4     0.699664     0.002250
+15    Staff_PC_37                     4     0.699664     0.002250
+16    Staff_PC_47                     4     0.699664     0.002250
+17    Staff_PC_60                     4     0.699664     0.002250
+18    Staff_PC_91                     4     0.699664     0.002250
+19    Staff_PC_111                    4     0.699664     0.002000
+20    Staff_PC_113                    4     0.699664     0.002000
+21    Staff_PC_123                    4     0.699664     0.002000
+22    Staff_PC_137                    4     0.699664     0.002000
+23    Staff_PC_144                    4     0.699664     0.002000
+24    Staff_PC_150                    4     0.699664     0.002000
+25    Staff_PC_197                    4     0.699664     0.002000
+
+--- Ranked by Random Walk Probability ---
+Rank  Target                          RW_Prob     CN   AdamicAdar
+1     ISP_A                          0.038750      0     0.000000
+2     ISP_B                          0.038250      0     0.000000
+3     Staff_PC_125                   0.003250      4     0.699664
+4     Staff_PC_51                    0.002750      4     0.699664
+5     Staff_PC_277                   0.002500      4     0.699664
+6     Staff_PC_53                    0.002500      4     0.699664
+7     Staff_PC_56                    0.002500      4     0.699664
+8     Staff_PC_6                     0.002500      4     0.699664
+9     Staff_PC_156                   0.002250      4     0.699664
+10    Staff_PC_171                   0.002250      4     0.699664
+11    Staff_PC_19                    0.002250      4     0.699664
+12    Staff_PC_192                   0.002250      4     0.699664
+13    Staff_PC_214                   0.002250      4     0.699664
+14    Staff_PC_240                   0.002250      4     0.699664
+15    Staff_PC_32                    0.002250      4     0.699664
+16    Staff_PC_35                    0.002250      4     0.699664
+17    Staff_PC_37                    0.002250      4     0.699664
+18    Staff_PC_47                    0.002250      4     0.699664
+19    Staff_PC_60                    0.002250      4     0.699664
+20    Staff_PC_91                    0.002250      4     0.699664
+21    Staff_PC_111                   0.002000      4     0.699664
+22    Staff_PC_113                   0.002000      4     0.699664
+23    Staff_PC_123                   0.002000      4     0.699664
+24    Staff_PC_137                   0.002000      4     0.699664
+25    Staff_PC_144                   0.002000      4     0.699664
