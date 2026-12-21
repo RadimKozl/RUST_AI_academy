@@ -1,0 +1,30 @@
+[package]
+name = "tensors_basics"
+version = "0.1.0"
+edition = "2024"
+authors = ["Radim Közl"]
+description = "Burn tensor basics & LeNet-CIFAR tutorial (RUST_AI_academy)"
+
+[lib]
+name = "tensors_basics"
+path = "src/lib.rs"
+
+[[bin]]
+name = "01_tensors_intro"
+path = "src/01_tensors_intro.rs"
+
+[[bin]]
+name = "02_lenet_cifar"
+path = "src/02_lenet_cifar.rs"
+
+[features]
+default = ["flex"]
+flex = ["burn/flex", "burn/train"]
+wgpu = ["burn/wgpu", "burn/train"]
+
+[dependencies]
+burn = { version = "0.22", default-features = false, features = ["std", "autodiff", "flex"] }
+anyhow = "1.0"
+
+[dev-dependencies]
+tempfile = "3.10"
