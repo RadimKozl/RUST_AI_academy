@@ -29,6 +29,7 @@ The academy is structured progressively from data wrangling and classical ML to 
 | **Data & Tensors** | Loading, transforming, and manipulating datasets & arrays | `polars`, `ndarray`, ownership & borrowing with large buffers |
 | **Classical ML** | Regression, classification, clustering, and evaluation | `linfa`, `smartcore`, feature pipelines, `Result`-based error handling |
 | **Deep Learning** | Neural networks, autodiff, training loops, and GPU/WGPU backends | `burn`, tensor shapes, custom layers, model serialization |
+| **Graph Data Science** | Graph projections, GNN inference (GCN, GraphSAGE), MLIR weights, community detection | `neo4rs`, `petgraph`, `rustworkx-core`, Neo4j GDS (v2026.07.1), PageRank, Louvain, FastRP |
 | **LLM & Agents** | Embeddings, RAG pipelines, tool calling, and structured outputs | `rig`, `graph-flow` |
 | **MCP-servers** | Create mcp servers for AI agents | |
 | **Inference & Serving** | Low-latency model serving, microservices, and Python interop | `tokio`, `axum`, `pyo3` |
@@ -42,6 +43,7 @@ RUST_AI_academy/
 ├── README.md
 ├── agents/                      # rig & graph-flow examples
 ├── base/                        # Base RUST examples
+├── graph_datascience/           # neo4rs & petgraph & rustworkx-core
 ├── machine_learning/            # Linfa & SmartCore examples
 ├── mcp/                         # rmcp & tokio & axum examples
 ├── ndarray/                     # ndarray examples
