@@ -146,7 +146,7 @@ impl GcnWeights {
         Ok(())
     }
 
-    /// Fallback váhy shodné s `model/trained_gcn_model.mlir` (`5 -> 10 -> 1`).
+    /// Fallback weights matching `model/trained_gcn_model.mlir` (`5 -> 10 -> 1`).
     pub fn trained_from_mlir() -> Result<Self, GcnInferError> {
         let w1 = Matrix::new(
             FEATURE_DIM,
